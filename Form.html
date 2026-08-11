@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information Form</title>
+</head>
+<body>
+    <h1>HTML Forms</h1>
+    <form>
+        <legend>Personal Information</legend>
+        <fieldset>
+        <label for="firstname">First Name:</label>
+        <input required type="text" id="firstname" name="first_name" value=""/>
+        <br>
+        <br>
+        <label for="lastname">Lats Name:</label>
+        <input type="text" id="lastname" name="last_name" value=""/>
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" value=""/>
+        <br>
+        <br>
+        <label for="Password">Password:</label>
+        <input type="password" id="password" name="password" value=""/>       
+        <br>
+        <br>
+        <label for="no">Number:</label>
+        <input type="number" id="no" name="no" value=""/>
+        </fieldset>
+        <label for="course">Course</label>
+        <select name="course" id="course">
+            <option disabled selected value="">--select a option--</option>
+            <option value="fullstack">Full Stack</option>
+            <option value="frontend">Frontend</option>
+            <option value="backend">Backend</option>
+        </select>
+        <br>
+        <br>
+        <p>Gender</p>
+        <input type="radio" name="gender" id="male" value="male"/>
+        <label for="male">MALE</label>
+        <input type="radio" name="gender" id="female" value="female"/>
+        <label for="female">FEMALE</label>
+        <br>
+        <br>
+        <p>Technologies</p>
+        <input type="checkbox" name="tech" id="html" value="html"/>
+        <label for="html">HTMl</label>
+        <input type="checkbox" name="tech" id="css" value="css"/>
+        <label for="css">CSS</label>
+        <input type="checkbox" name="tech" id="java" value="java"/>
+        <label for="java">JAVA</label>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
